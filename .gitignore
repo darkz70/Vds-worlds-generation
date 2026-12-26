@@ -1,8 +1,7 @@
 # Gradle
 .gradle/
-mod/build/
 build/
-!mod/gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.jar
 
 # IDE
 .idea/

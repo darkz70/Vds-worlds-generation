@@ -1,8 +1,11 @@
 # 8 Worlds — восемь миров для сериала (Minecraft 1.21.1 · Fabric)
 
 Мод добавляет **8 измерений с полностью разной генерацией** и удобный переход между ними:
-ключи, порталы и команда `/worlds`. Всё в одном моде — ничего дополнительно ставить не нужно,
-кроме **Fabric Loader** и **Fabric API**.
+ключи, порталы и команда `/worlds`. Всё в одном моде — дополнительно нужны только
+**Fabric Loader** и **Fabric API**.
+
+* Скачать: **[Releases](../../releases/latest)**
+* История версий: **[CHANGELOG.md](CHANGELOG.md)**
 
 ---
 
@@ -41,14 +44,15 @@
 **Ключи.** У каждого мира свой ключ. Найти их можно:
 
 * в креативе — поиск по названию («Ключ: Пышный лес»);
-* крафтом — **золотой слиток + материал мира** (алмаз/аметист/призмарин/огненный порошок/синий лёд/песок/перо/эндер-жемчуг), «Ключ: обычный мир» — золото + компас;
+* крафтом — **золотой слиток + материал мира** (саженец дуба / аметист / призмарин /
+  огненный порошок / синий лёд / песок / перо / эндер-жемчуг), «Ключ: обычный мир» — золото + компас;
 * командой `/give @s eightworlds:key_lush` (и так далее для любого id).
 
 **Портал.** Возьми ключ в руку и нажми **ПКМ по боковой стороне блока** — появится портал 2×3.
 Зайди в него — и ты в другом мире, на поверхности, с эффектом медленного падения.
-Портал не ломается от руки, но его можно убрать или поставить заново тем же ключом.
+Портал можно сломать рукой и поставить заново тем же ключом.
 
-**Shift + ПКМ** — телепорт сразу, без постройки портала (удобно для оператора на съёмках).
+**Shift + ПКМ** — телепорт сразу, без постройки портала (удобно оператору на съёмках).
 
 **Обратно** — «Ключ: обычный мир» или команда.
 
@@ -64,38 +68,62 @@
 
 ## Сборка своими руками
 
-Нужен **JDK 21** (Gradle тянется сам, обёртка не требуется):
+Нужен **JDK 25** (Loom 1.20 собран под него; сам мод компилируется под Java 21).
+Gradle 9.9.4 скачает обёртка `./gradlew`:
 
 ```bash
-cd mod
-gradle build          # готовый jar: mod/build/libs/eightworlds-1.0.0.jar
+./gradlew build        # Windows: gradlew.bat build
+# готовый jar: build/libs/eightworlds-1.0.0.jar
 ```
 
-Либо просто пушни в GitHub — workflow `.github/workflows/build.yml` соберёт jar
-и положит его в артефакты сборки.
+Либо просто пушни в GitHub — workflow `.github/workflows/build.yml` соберёт jar,
+положит его в артефакты и обновит релиз.
+
+---
+
+## Структура проекта
+
+```
+src/main/java/com/eightworlds/
+  EightWorlds.java     — точка входа мода
+  ModBlocks.java       — блок портала (состояние world = 0..8)
+  ModItems.java        — 9 ключей (8 миров + обычный мир)
+  WorldKeyItem.java    — поведение ключа: ПКМ — портал, Shift+ПКМ — телепорт
+  WorldTravel.java     — телепорт и проверка «игрок стоит в портале»
+  ModCommands.java     — команда /worlds
+  Worlds.java          — список миров и их названий
+
+src/main/resources/
+  data/eightworlds/
+    dimension/*.json          — генератор и биомы каждого мира
+    dimension_type/*.json     — высота, свет, туман, потолок, кровати
+    function/tp/*.mcfunction  — перенос игрока в мир (всегда на поверхность)
+    function/home.mcfunction  — возврат в обычный мир
+    recipe/key_*.json         — крафты ключей
+  assets/eightworlds/
+    blockstates/, models/, textures/   — порталы и ключи
+    lang/ru_ru.json, lang/en_us.json   — названия
+```
 
 ---
 
 ## Как менять генерацию
 
-Данные миров лежат в `mod/src/main/resources/data/eightworlds/`:
+Всё в JSON, никаких скриптов.
 
-```
-dimension/*.json        — какое измерение какой генератор использует
-dimension_type/*.json   — высота, свет, туман, кровати, потолок
-function/tp/*.mcfunction— как игрок попадает в мир (spreadplayers по поверхности)
-recipe/key_*.json       — крафты ключей
-```
+* **Биомы мира** — список `generator.biome_source.biomes` в `dimension/<мир>.json`.
+  Каждая запись: биом + параметры климата (`temperature`, `humidity`, `continentalness`,
+  `erosion`, `weirdness`, `depth`, `offset`). Добавил запись — биом появился в мире.
+* **Рельеф** — `generator.settings`: `minecraft:overworld`, `large_biomes`, `amplified`,
+  `caves`, `floating_islands`, `nether`, `end` или свой файл в `worldgen/noise_settings`.
+* **Свет, туман, высота, потолок, кровати** — `dimension_type/<мир>.json`
+  (`effects`, `ambient_light`, `has_ceiling`, `fixed_time`, `min_y`, `height`).
+* **Куда приземляется игрок** — `function/tp/<N>.mcfunction` (`spreadplayers ... under N`).
+* **Названия** — `assets/eightworlds/lang/ru_ru.json`.
 
-Биомы и рецепты удобнее править таблицей в `tools/generate_data.py` (`WORLDS`) и запускать:
-
-```bash
-python3 tools/generate_data.py     # перегенерация всех JSON
-python3 tools/make_textures.py     # текстуры ключей и порталов (нужен pillow)
-```
-
-Чтобы добавить девятый мир — допиши элемент в `WORLDS`, увеличив диапазон в
-`ModBlocks.WORLD` (сейчас `0..8`) и сгенерируй данные заново.
+**Девятый мир:** добавить `dimension/nine.json` + `dimension_type/nine.json` +
+`function/tp/9.mcfunction`, поднять границу `ModBlocks.WORLD` (сейчас `0..8`), добавить вариант в
+`assets/eightworlds/blockstates/world_portal.json`, ключ в `ModItems` и запись в `Worlds`.
 
 ---
 
@@ -103,7 +131,8 @@ python3 tools/make_textures.py     # текстуры ключей и порта
 
 * Версия: Minecraft **1.21.1**, Fabric Loader **0.20.1+**, Fabric API, Java 21.
 * Миры создаются в одном сейве, координаты общие (масштаб 1:1, как в оверворлде).
-* Телепорт делается ванильными командами в `function`, поэтому игрок всегда встаёт
+* Телепорт выполняется ванильными командами из `function`, поэтому игрок всегда встаёт
   на поверхность, а не внутрь породы.
-* Лимиты измерения (высота/потолок) подобраны под ванильные генераторы 1.21.1:
+* Лимиты измерения подобраны под ванильные генераторы 1.21.1:
   `caves` — 192 блока, `floating_islands` — 0..256, `nether` — 0..128, `end` — 0..128.
+* Сборка мод-джарника: Gradle 9.9.4 + JDK 25 (Loom), целевая версия байткода — Java 21.
