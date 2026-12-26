@@ -14,11 +14,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: JDK 21
+      # Loom 1.20.x собран под JDK 25, а сам мод компилируется под Java 21
+      - name: JDK 25
         uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: '21'
+          java-version: '25'
 
       - name: Gradle
         uses: gradle/actions/setup-gradle@v4
