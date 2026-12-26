@@ -25,7 +25,8 @@
 
 ## Установка
 
-1. Скачай `eightworlds-1.0.0.jar` (вкладка **Releases** или артефакт сборки Actions).
+1. Скачай **`eightworlds-1.0.0.jar`** со страницы **[Releases](../../releases/latest)**
+   (или из артефактов сборки в GitHub Actions).
 2. Нужен **Minecraft 1.21.1** + **Fabric Loader** + **[Fabric API](https://modrinth.com/mod/fabric-api)** для 1.21.1.
 3. Положи джарник и Fabric API в папку `mods` (клиент или сервер — мод работает и там, и там).
 4. Запусти игру, создай/открой мир — при загрузке в чате появится `[8 Worlds]`.

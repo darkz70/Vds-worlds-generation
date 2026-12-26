@@ -80,7 +80,9 @@ jobs:
           {
             echo "**$JAR**"
             echo '```'
-            unzip -l "$JAR" | head -45
+            unzip -l "$JAR" | grep -E '\.class|data/eightworlds/(dimension|function)|fabric.mod.json' | head -40
+            echo
+            echo "всего файлов: $(unzip -l "$JAR" | tail -1)" 
             echo '```'
           } > /tmp/report.md
           jq -Rs '{body: .}' /tmp/report.md > /tmp/body.json
