@@ -1,0 +1,14 @@
+# Gradle
+.gradle/
+mod/build/
+build/
+!mod/gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# система
+.DS_Store
+Thumbs.db

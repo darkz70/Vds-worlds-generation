@@ -1,0 +1,23 @@
+{
+  "block.eightworlds.world_portal": "Портал мира",
+  "item.eightworlds.key_home": "Ключ: обычный мир",
+  "item.eightworlds.key.need_wall": "Портал ставится на вертикальную стену",
+  "item.eightworlds.key.no_room": "Нет места: нужно 2x3 свободных блока",
+  "item.eightworlds.key.placed": "Портал в мир «%s» создан",
+  "item.eightworlds.key_lush": "Ключ: Пышный лес",
+  "block.eightworlds.world_portal.lush": "Пышный лес",
+  "item.eightworlds.key_caverns": "Ключ: Глубинные пещеры",
+  "block.eightworlds.world_portal.caverns": "Глубинные пещеры",
+  "item.eightworlds.key_oceans": "Ключ: Бескрайний океан",
+  "block.eightworlds.world_portal.oceans": "Бескрайний океан",
+  "item.eightworlds.key_ashen": "Ключ: Пепельные пустоши",
+  "block.eightworlds.world_portal.ashen": "Пепельные пустоши",
+  "item.eightworlds.key_frozen": "Ключ: Ледяные пики",
+  "block.eightworlds.world_portal.frozen": "Ледяные пики",
+  "item.eightworlds.key_flatlands": "Ключ: Ровные земли",
+  "block.eightworlds.world_portal.flatlands": "Ровные земли",
+  "item.eightworlds.key_skyislands": "Ключ: Небесные острова",
+  "block.eightworlds.world_portal.skyislands": "Небесные острова",
+  "item.eightworlds.key_endless": "Ключ: Край",
+  "block.eightworlds.world_portal.endless": "Край"
+}

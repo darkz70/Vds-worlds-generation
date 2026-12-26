@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "world=0": {
+      "model": "eightworlds:block/portal_home"
+    },
+    "world=1": {
+      "model": "eightworlds:block/portal_lush"
+    },
+    "world=2": {
+      "model": "eightworlds:block/portal_caverns"
+    },
+    "world=3": {
+      "model": "eightworlds:block/portal_oceans"
+    },
+    "world=4": {
+      "model": "eightworlds:block/portal_ashen"
+    },
+    "world=5": {
+      "model": "eightworlds:block/portal_frozen"
+    },
+    "world=6": {
+      "model": "eightworlds:block/portal_flatlands"
+    },
+    "world=7": {
+      "model": "eightworlds:block/portal_skyislands"
+    },
+    "world=8": {
+      "model": "eightworlds:block/portal_endless"
+    }
+  }
+}
