@@ -4,28 +4,43 @@
       "model": "eightworlds:block/portal_home"
     },
     "world=1": {
-      "model": "eightworlds:block/portal_lush"
+      "model": "eightworlds:block/portal_time"
     },
     "world=2": {
-      "model": "eightworlds:block/portal_caverns"
+      "model": "eightworlds:block/portal_matter"
     },
     "world=3": {
-      "model": "eightworlds:block/portal_oceans"
+      "model": "eightworlds:block/portal_space"
     },
     "world=4": {
-      "model": "eightworlds:block/portal_ashen"
+      "model": "eightworlds:block/portal_lush"
     },
     "world=5": {
-      "model": "eightworlds:block/portal_frozen"
+      "model": "eightworlds:block/portal_death"
     },
     "world=6": {
-      "model": "eightworlds:block/portal_flatlands"
+      "model": "eightworlds:block/portal_dark"
     },
     "world=7": {
-      "model": "eightworlds:block/portal_skyislands"
+      "model": "eightworlds:block/portal_light"
     },
     "world=8": {
-      "model": "eightworlds:block/portal_endless"
+      "model": "eightworlds:block/portal_skyislands"
+    },
+    "world=9": {
+      "model": "eightworlds:block/portal_stone"
+    },
+    "world=10": {
+      "model": "eightworlds:block/portal_ashen"
+    },
+    "world=11": {
+      "model": "eightworlds:block/portal_oceans"
+    },
+    "world=12": {
+      "model": "eightworlds:block/portal_energy"
+    },
+    "world=13": {
+      "model": "eightworlds:block/portal_illusion"
     }
   }
 }

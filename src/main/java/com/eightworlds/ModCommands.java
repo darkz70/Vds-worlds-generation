@@ -15,11 +15,12 @@ public final class ModCommands {
 						.requires(source -> source.hasPermission(2))
 						.then(Commands.literal("list").executes(context -> {
 							CommandSourceStack source = context.getSource();
-							source.sendSuccess(() -> Component.literal("8 Worlds:"), false);
+							source.sendSuccess(() -> Component.literal("8 Worlds · 13 аспектов:"), false);
 
 							for (int i = 1; i <= Worlds.count(); i++) {
 								final int n = i;
-								source.sendSuccess(() -> Component.literal("  " + n + ". " + Worlds.nameRu(n)), false);
+								source.sendSuccess(() -> Component.literal(
+										"  " + n + ". " + Worlds.nameRu(n) + "  (" + Worlds.aspect(n) + ")"), false);
 							}
 
 							return 1;

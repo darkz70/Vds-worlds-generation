@@ -1,0 +1,46 @@
+{
+  "type": "eightworlds:matter",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        },
+        {
+          "block": "minecraft:stone",
+          "height": 46
+        },
+        {
+          "block": "minecraft:copper_ore",
+          "height": 4
+        },
+        {
+          "block": "minecraft:iron_ore",
+          "height": 4
+        },
+        {
+          "block": "minecraft:coal_ore",
+          "height": 3
+        },
+        {
+          "block": "minecraft:gold_ore",
+          "height": 2
+        },
+        {
+          "block": "minecraft:granite",
+          "height": 2
+        },
+        {
+          "block": "minecraft:stone",
+          "height": 2
+        }
+      ],
+      "biome": "minecraft:badlands",
+      "lakes": false,
+      "features": true,
+      "structure_overrides": []
+    }
+  }
+}
