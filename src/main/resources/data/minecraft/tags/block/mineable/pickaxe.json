@@ -1,0 +1,30 @@
+{
+  "values": [
+    "eightworlds:time_stone",
+    "eightworlds:matter_stone",
+    "eightworlds:space_stone",
+    "eightworlds:lush_stone",
+    "eightworlds:death_stone",
+    "eightworlds:dark_stone",
+    "eightworlds:light_stone",
+    "eightworlds:skyislands_stone",
+    "eightworlds:stone_stone",
+    "eightworlds:ashen_stone",
+    "eightworlds:oceans_stone",
+    "eightworlds:energy_stone",
+    "eightworlds:illusion_stone",
+    "eightworlds:time_crystal",
+    "eightworlds:matter_crystal",
+    "eightworlds:space_crystal",
+    "eightworlds:lush_crystal",
+    "eightworlds:death_crystal",
+    "eightworlds:dark_crystal",
+    "eightworlds:light_crystal",
+    "eightworlds:skyislands_crystal",
+    "eightworlds:stone_crystal",
+    "eightworlds:ashen_crystal",
+    "eightworlds:oceans_crystal",
+    "eightworlds:energy_crystal",
+    "eightworlds:illusion_crystal"
+  ]
+}

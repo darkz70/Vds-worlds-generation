@@ -9,24 +9,12 @@
           "height": 1
         },
         {
-          "block": "minecraft:deepslate",
-          "height": 26
+          "block": "eightworlds:matter_stone",
+          "height": 56
         },
         {
-          "block": "minecraft:stone",
-          "height": 18
-        },
-        {
-          "block": "minecraft:granite",
-          "height": 6
-        },
-        {
-          "block": "minecraft:copper_ore",
-          "height": 4
-        },
-        {
-          "block": "minecraft:dirt",
-          "height": 8
+          "block": "eightworlds:matter_soil",
+          "height": 7
         }
       ],
       "biome": "eightworlds:matter_core",
