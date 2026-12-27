@@ -3,10 +3,10 @@
   "downfall": 0.5,
   "has_precipitation": true,
   "effects": {
-    "sky_color": 8604592,
-    "fog_color": 12883184,
-    "water_color": 10181072,
-    "water_fog_color": 2889794
+    "sky_color": 6238606,
+    "fog_color": 11696360,
+    "water_color": 7355048,
+    "water_fog_color": 1969198
   },
   "carvers": {
     "air": [
@@ -45,7 +45,8 @@
     [
       "minecraft:trees_cherry",
       "minecraft:flower_flower_forest",
-      "minecraft:patch_grass_normal"
+      "minecraft:patch_grass_normal",
+      "minecraft:glow_lichen"
     ],
     []
   ],
@@ -65,14 +66,7 @@
         "maxCount": 3
       }
     ],
-    "creature": [
-      {
-        "type": "minecraft:sheep",
-        "weight": 6,
-        "minCount": 1,
-        "maxCount": 3
-      }
-    ],
+    "creature": [],
     "ambient": [
       {
         "type": "minecraft:bat",

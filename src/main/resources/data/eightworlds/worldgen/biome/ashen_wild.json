@@ -3,10 +3,10 @@
   "downfall": 0.0,
   "has_precipitation": false,
   "effects": {
-    "sky_color": 9777954,
-    "fog_color": 15759430,
-    "water_color": 11549736,
-    "water_fog_color": 4725268
+    "sky_color": 4599848,
+    "fog_color": 9600624,
+    "water_color": 6840408,
+    "water_fog_color": 2104603
   },
   "carvers": {
     "air": [
@@ -44,7 +44,8 @@
     ],
     [
       "minecraft:patch_dead_bush_2",
-      "minecraft:spring_lava"
+      "minecraft:spring_lava",
+      "minecraft:patch_fire"
     ],
     []
   ],
