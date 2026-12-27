@@ -2,7 +2,7 @@
   "type": "eightworlds:energy",
   "generator": {
     "type": "minecraft:noise",
-    "settings": "minecraft:overworld",
+    "settings": "minecraft:amplified",
     "biome_source": {
       "type": "minecraft:multi_noise",
       "biomes": [
@@ -43,298 +43,10 @@
           }
         },
         {
-          "biome": "minecraft:beach",
+          "biome": "minecraft:savanna",
           "parameters": {
             "temperature": -1.0,
             "humidity": -1.0,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": -1.0,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": -1.0,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": -1.0,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": -1.0,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": -0.35,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": -0.35,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": -0.35,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": -0.35,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": -0.35,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": -0.35,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": -0.35,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": -0.35,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.1,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.1,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.1,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.1,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.1,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.1,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.1,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.1,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.45,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.45,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.45,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.45,
             "continentalness": -0.19,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -346,6 +58,294 @@
           "biome": "minecraft:savanna",
           "parameters": {
             "temperature": -1.0,
+            "humidity": -1.0,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": -1.0,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": -1.0,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": -1.0,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": -0.35,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": -0.35,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": -0.35,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": -0.35,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": -0.35,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": -0.35,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": -0.35,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": -0.35,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.1,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.1,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.1,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.1,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.1,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.1,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.1,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.1,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.45,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.45,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.45,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.45,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -1.0,
             "humidity": 0.45,
             "continentalness": 0.03,
             "erosion": 0.0,
@@ -427,7 +427,7 @@
           }
         },
         {
-          "biome": "minecraft:beach",
+          "biome": "minecraft:savanna_plateau",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.9,
@@ -439,7 +439,7 @@
           }
         },
         {
-          "biome": "minecraft:savanna",
+          "biome": "minecraft:savanna_plateau",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.9,
@@ -523,298 +523,10 @@
           }
         },
         {
-          "biome": "minecraft:beach",
+          "biome": "minecraft:savanna",
           "parameters": {
             "temperature": -0.45,
             "humidity": -1.0,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": -1.0,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": -1.0,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": -1.0,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": -1.0,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": -0.35,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": -0.35,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": -0.35,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": -0.35,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": -0.35,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": -0.35,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": -0.35,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": -0.35,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.1,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.1,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.1,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.1,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.1,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.1,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.1,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.1,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.45,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.45,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.45,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.45,
             "continentalness": -0.19,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -826,7 +538,7 @@
           "biome": "minecraft:savanna",
           "parameters": {
             "temperature": -0.45,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 0.03,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -838,7 +550,7 @@
           "biome": "minecraft:badlands",
           "parameters": {
             "temperature": -0.45,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 0.3,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -850,7 +562,7 @@
           "biome": "minecraft:eroded_badlands",
           "parameters": {
             "temperature": -0.45,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 0.6,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -862,7 +574,7 @@
           "biome": "minecraft:eroded_badlands",
           "parameters": {
             "temperature": -0.45,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 1.0,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -874,7 +586,7 @@
           "biome": "minecraft:warm_ocean",
           "parameters": {
             "temperature": -0.45,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -1.2,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -886,7 +598,7 @@
           "biome": "minecraft:warm_ocean",
           "parameters": {
             "temperature": -0.45,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -0.7,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -898,7 +610,7 @@
           "biome": "minecraft:beach",
           "parameters": {
             "temperature": -0.45,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -0.35,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -907,10 +619,10 @@
           }
         },
         {
-          "biome": "minecraft:beach",
+          "biome": "minecraft:savanna",
           "parameters": {
             "temperature": -0.45,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -0.19,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -922,6 +634,294 @@
           "biome": "minecraft:savanna",
           "parameters": {
             "temperature": -0.45,
+            "humidity": -0.35,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": -0.35,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": -0.35,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": -0.35,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.1,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.1,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.1,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.1,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.1,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.1,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.1,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.1,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.45,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.45,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.45,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.45,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.45,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.45,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.45,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.45,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.9,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.9,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.9,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.9,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -0.45,
             "humidity": 0.9,
             "continentalness": 0.03,
             "erosion": 0.0,
@@ -1003,298 +1003,10 @@
           }
         },
         {
-          "biome": "minecraft:beach",
+          "biome": "minecraft:savanna",
           "parameters": {
             "temperature": -0.15,
             "humidity": -1.0,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": -1.0,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": -1.0,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": -1.0,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": -1.0,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": -0.35,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": -0.35,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": -0.35,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": -0.35,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": -0.35,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": -0.35,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": -0.35,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": -0.35,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.1,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.1,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.1,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.1,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.1,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.1,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.1,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.1,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.45,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.45,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.45,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.45,
             "continentalness": -0.19,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1306,7 +1018,7 @@
           "biome": "minecraft:savanna",
           "parameters": {
             "temperature": -0.15,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 0.03,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1318,7 +1030,7 @@
           "biome": "minecraft:badlands",
           "parameters": {
             "temperature": -0.15,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 0.3,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1330,7 +1042,7 @@
           "biome": "minecraft:eroded_badlands",
           "parameters": {
             "temperature": -0.15,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 0.6,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1342,7 +1054,7 @@
           "biome": "minecraft:eroded_badlands",
           "parameters": {
             "temperature": -0.15,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 1.0,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1354,7 +1066,7 @@
           "biome": "minecraft:warm_ocean",
           "parameters": {
             "temperature": -0.15,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -1.2,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1366,7 +1078,7 @@
           "biome": "minecraft:warm_ocean",
           "parameters": {
             "temperature": -0.15,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -0.7,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1378,7 +1090,7 @@
           "biome": "minecraft:beach",
           "parameters": {
             "temperature": -0.15,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -0.35,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1387,10 +1099,10 @@
           }
         },
         {
-          "biome": "minecraft:beach",
+          "biome": "minecraft:savanna",
           "parameters": {
             "temperature": -0.15,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -0.19,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1402,6 +1114,294 @@
           "biome": "minecraft:savanna",
           "parameters": {
             "temperature": -0.15,
+            "humidity": -0.35,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": -0.35,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": -0.35,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": -0.35,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.1,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.1,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.1,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.1,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.1,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.1,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.1,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.1,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.45,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.45,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.45,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.45,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.45,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.45,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.45,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.45,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.9,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.9,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.9,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.9,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": -0.15,
             "humidity": 0.9,
             "continentalness": 0.03,
             "erosion": 0.0,
@@ -1483,298 +1483,10 @@
           }
         },
         {
-          "biome": "minecraft:beach",
+          "biome": "minecraft:savanna",
           "parameters": {
             "temperature": 0.2,
             "humidity": -1.0,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": -1.0,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": -1.0,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": -1.0,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": -1.0,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": -0.35,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": -0.35,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": -0.35,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": -0.35,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": -0.35,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": -0.35,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": -0.35,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": -0.35,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": 0.1,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": 0.1,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": 0.1,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": 0.1,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": 0.1,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": 0.1,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": 0.1,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": 0.1,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": 0.45,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": 0.45,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": 0.45,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 0.2,
-            "humidity": 0.45,
             "continentalness": -0.19,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1786,7 +1498,7 @@
           "biome": "minecraft:savanna",
           "parameters": {
             "temperature": 0.2,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 0.03,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1798,7 +1510,7 @@
           "biome": "minecraft:badlands",
           "parameters": {
             "temperature": 0.2,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 0.3,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1810,7 +1522,7 @@
           "biome": "minecraft:eroded_badlands",
           "parameters": {
             "temperature": 0.2,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 0.6,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1822,7 +1534,7 @@
           "biome": "minecraft:eroded_badlands",
           "parameters": {
             "temperature": 0.2,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 1.0,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1834,7 +1546,7 @@
           "biome": "minecraft:warm_ocean",
           "parameters": {
             "temperature": 0.2,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -1.2,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1846,7 +1558,7 @@
           "biome": "minecraft:warm_ocean",
           "parameters": {
             "temperature": 0.2,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -0.7,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1858,7 +1570,7 @@
           "biome": "minecraft:beach",
           "parameters": {
             "temperature": 0.2,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -0.35,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1867,10 +1579,10 @@
           }
         },
         {
-          "biome": "minecraft:beach",
+          "biome": "minecraft:savanna",
           "parameters": {
             "temperature": 0.2,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -0.19,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1882,6 +1594,294 @@
           "biome": "minecraft:savanna",
           "parameters": {
             "temperature": 0.2,
+            "humidity": -0.35,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": -0.35,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": -0.35,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": -0.35,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.1,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.1,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.1,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.1,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.1,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.1,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.1,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.1,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.45,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.45,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.45,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.45,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.45,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.45,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.45,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.45,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.9,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.9,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.9,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 0.2,
+            "humidity": 0.9,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 0.2,
             "humidity": 0.9,
             "continentalness": 0.03,
             "erosion": 0.0,
@@ -1963,298 +1963,10 @@
           }
         },
         {
-          "biome": "minecraft:beach",
+          "biome": "minecraft:savanna",
           "parameters": {
             "temperature": 0.55,
             "humidity": -1.0,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": -1.0,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": -1.0,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": -1.0,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": -1.0,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": -0.35,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": -0.35,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": -0.35,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": -0.35,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": -0.35,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": -0.35,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": -0.35,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": -0.35,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": 0.1,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": 0.1,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": 0.1,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": 0.1,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": 0.1,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": 0.1,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": 0.1,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": 0.1,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": 0.45,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": 0.45,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": 0.45,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 0.55,
-            "humidity": 0.45,
             "continentalness": -0.19,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -2266,7 +1978,7 @@
           "biome": "minecraft:savanna",
           "parameters": {
             "temperature": 0.55,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 0.03,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -2278,7 +1990,7 @@
           "biome": "minecraft:badlands",
           "parameters": {
             "temperature": 0.55,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 0.3,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -2290,7 +2002,7 @@
           "biome": "minecraft:eroded_badlands",
           "parameters": {
             "temperature": 0.55,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 0.6,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -2302,7 +2014,7 @@
           "biome": "minecraft:eroded_badlands",
           "parameters": {
             "temperature": 0.55,
-            "humidity": 0.45,
+            "humidity": -1.0,
             "continentalness": 1.0,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -2314,7 +2026,7 @@
           "biome": "minecraft:warm_ocean",
           "parameters": {
             "temperature": 0.55,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -1.2,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -2326,7 +2038,7 @@
           "biome": "minecraft:warm_ocean",
           "parameters": {
             "temperature": 0.55,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -0.7,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -2338,7 +2050,7 @@
           "biome": "minecraft:beach",
           "parameters": {
             "temperature": 0.55,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -0.35,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -2347,10 +2059,10 @@
           }
         },
         {
-          "biome": "minecraft:beach",
+          "biome": "minecraft:savanna",
           "parameters": {
             "temperature": 0.55,
-            "humidity": 0.9,
+            "humidity": -0.35,
             "continentalness": -0.19,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -2362,6 +2074,294 @@
           "biome": "minecraft:savanna",
           "parameters": {
             "temperature": 0.55,
+            "humidity": -0.35,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": -0.35,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": -0.35,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": -0.35,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.1,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.1,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.1,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.1,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.1,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.1,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.1,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.1,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.45,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.45,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.45,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.45,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.45,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.45,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.45,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.45,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.9,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.9,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.9,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 0.55,
+            "humidity": 0.9,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 0.55,
             "humidity": 0.9,
             "continentalness": 0.03,
             "erosion": 0.0,
@@ -2443,298 +2443,10 @@
           }
         },
         {
-          "biome": "minecraft:beach",
+          "biome": "minecraft:savanna",
           "parameters": {
             "temperature": 1.0,
             "humidity": -1.0,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": -1.0,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": -1.0,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": -1.0,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": -1.0,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": -0.35,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": -0.35,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": -0.35,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": -0.35,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": -0.35,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": -0.35,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": -0.35,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": -0.35,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": 0.1,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": 0.1,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": 0.1,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": 0.1,
-            "continentalness": -0.19,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:savanna_plateau",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": 0.1,
-            "continentalness": 0.03,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:badlands",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": 0.1,
-            "continentalness": 0.3,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": 0.1,
-            "continentalness": 0.6,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:eroded_badlands",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": 0.1,
-            "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": 0.45,
-            "continentalness": -1.2,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:warm_ocean",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": 0.45,
-            "continentalness": -0.7,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": 0.45,
-            "continentalness": -0.35,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:beach",
-          "parameters": {
-            "temperature": 1.0,
-            "humidity": 0.45,
             "continentalness": -0.19,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -2746,6 +2458,294 @@
           "biome": "minecraft:savanna",
           "parameters": {
             "temperature": 1.0,
+            "humidity": -1.0,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": -1.0,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": -1.0,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": -1.0,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": -0.35,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": -0.35,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": -0.35,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": -0.35,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": -0.35,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": -0.35,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": -0.35,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": -0.35,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": 0.1,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": 0.1,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": 0.1,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": 0.1,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": 0.1,
+            "continentalness": 0.03,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": 0.1,
+            "continentalness": 0.3,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": 0.1,
+            "continentalness": 0.6,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": 0.1,
+            "continentalness": 1.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": 0.45,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": 0.45,
+            "continentalness": -0.7,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": 0.45,
+            "continentalness": -0.35,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 1.0,
+            "humidity": 0.45,
+            "continentalness": -0.19,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "temperature": 1.0,
             "humidity": 0.45,
             "continentalness": 0.03,
             "erosion": 0.0,
@@ -2827,7 +2827,7 @@
           }
         },
         {
-          "biome": "minecraft:beach",
+          "biome": "minecraft:savanna_plateau",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.9,
@@ -2839,7 +2839,7 @@
           }
         },
         {
-          "biome": "minecraft:savanna",
+          "biome": "minecraft:savanna_plateau",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.9,

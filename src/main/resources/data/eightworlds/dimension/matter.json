@@ -10,10 +10,14 @@
         },
         {
           "block": "minecraft:stone",
-          "height": 46
+          "height": 37
         },
         {
           "block": "minecraft:copper_ore",
+          "height": 4
+        },
+        {
+          "block": "minecraft:granite",
           "height": 4
         },
         {
@@ -21,7 +25,11 @@
           "height": 4
         },
         {
-          "block": "minecraft:coal_ore",
+          "block": "minecraft:orange_terracotta",
+          "height": 4
+        },
+        {
+          "block": "minecraft:white_terracotta",
           "height": 3
         },
         {
@@ -29,11 +37,11 @@
           "height": 2
         },
         {
-          "block": "minecraft:granite",
-          "height": 2
+          "block": "minecraft:red_terracotta",
+          "height": 3
         },
         {
-          "block": "minecraft:stone",
+          "block": "minecraft:terracotta",
           "height": 2
         }
       ],

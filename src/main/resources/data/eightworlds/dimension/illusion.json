@@ -2,7 +2,7 @@
   "type": "eightworlds:illusion",
   "generator": {
     "type": "minecraft:noise",
-    "settings": "minecraft:overworld",
+    "settings": "minecraft:end",
     "biome_source": {
       "type": "minecraft:multi_noise",
       "biomes": [
@@ -55,7 +55,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -1.0,
             "humidity": -1.0,
@@ -67,7 +67,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -1.0,
             "humidity": -1.0,
@@ -79,7 +79,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -1.0,
             "humidity": -1.0,
@@ -91,7 +91,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -1.0,
             "humidity": -1.0,
@@ -151,7 +151,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -1.0,
             "humidity": -0.35,
@@ -163,7 +163,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -1.0,
             "humidity": -0.35,
@@ -175,7 +175,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -1.0,
             "humidity": -0.35,
@@ -187,7 +187,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -1.0,
             "humidity": -0.35,
@@ -247,7 +247,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.1,
@@ -259,7 +259,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.1,
@@ -271,7 +271,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.1,
@@ -283,23 +283,11 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.1,
             "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:the_void",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.45,
-            "continentalness": -1.2,
             "erosion": 0.0,
             "weirdness": 0.0,
             "depth": 0.0,
@@ -311,6 +299,18 @@
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.45,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:the_void",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.45,
             "continentalness": -0.7,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -343,7 +343,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.45,
@@ -355,7 +355,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.45,
@@ -367,7 +367,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.45,
@@ -379,23 +379,11 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.45,
             "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:the_void",
-          "parameters": {
-            "temperature": -1.0,
-            "humidity": 0.9,
-            "continentalness": -1.2,
             "erosion": 0.0,
             "weirdness": 0.0,
             "depth": 0.0,
@@ -407,6 +395,18 @@
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.9,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:the_void",
+          "parameters": {
+            "temperature": -1.0,
+            "humidity": 0.9,
             "continentalness": -0.7,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -439,7 +439,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.9,
@@ -451,7 +451,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.9,
@@ -463,7 +463,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.9,
@@ -475,7 +475,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -1.0,
             "humidity": 0.9,
@@ -535,7 +535,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -0.45,
             "humidity": -1.0,
@@ -547,7 +547,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -0.45,
             "humidity": -1.0,
@@ -559,7 +559,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.45,
             "humidity": -1.0,
@@ -571,7 +571,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.45,
             "humidity": -1.0,
@@ -631,7 +631,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -0.45,
             "humidity": -0.35,
@@ -643,7 +643,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -0.45,
             "humidity": -0.35,
@@ -655,7 +655,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.45,
             "humidity": -0.35,
@@ -667,7 +667,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.45,
             "humidity": -0.35,
@@ -727,7 +727,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.1,
@@ -739,7 +739,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.1,
@@ -751,7 +751,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.1,
@@ -763,23 +763,11 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.1,
             "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:the_void",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.45,
-            "continentalness": -1.2,
             "erosion": 0.0,
             "weirdness": 0.0,
             "depth": 0.0,
@@ -791,6 +779,18 @@
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.45,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:the_void",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.45,
             "continentalness": -0.7,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -823,7 +823,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.45,
@@ -835,7 +835,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.45,
@@ -847,7 +847,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.45,
@@ -859,23 +859,11 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.45,
             "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:the_void",
-          "parameters": {
-            "temperature": -0.45,
-            "humidity": 0.9,
-            "continentalness": -1.2,
             "erosion": 0.0,
             "weirdness": 0.0,
             "depth": 0.0,
@@ -887,6 +875,18 @@
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.9,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:the_void",
+          "parameters": {
+            "temperature": -0.45,
+            "humidity": 0.9,
             "continentalness": -0.7,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -919,7 +919,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.9,
@@ -931,7 +931,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.9,
@@ -943,7 +943,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.9,
@@ -955,7 +955,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.45,
             "humidity": 0.9,
@@ -1015,7 +1015,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -0.15,
             "humidity": -1.0,
@@ -1027,7 +1027,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -0.15,
             "humidity": -1.0,
@@ -1039,7 +1039,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.15,
             "humidity": -1.0,
@@ -1051,7 +1051,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.15,
             "humidity": -1.0,
@@ -1111,7 +1111,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -0.15,
             "humidity": -0.35,
@@ -1123,7 +1123,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -0.15,
             "humidity": -0.35,
@@ -1135,7 +1135,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.15,
             "humidity": -0.35,
@@ -1147,7 +1147,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.15,
             "humidity": -0.35,
@@ -1207,7 +1207,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.1,
@@ -1219,7 +1219,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.1,
@@ -1231,7 +1231,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.1,
@@ -1243,7 +1243,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.1,
@@ -1303,7 +1303,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.45,
@@ -1315,7 +1315,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.45,
@@ -1327,7 +1327,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.45,
@@ -1339,23 +1339,11 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.45,
             "continentalness": 1.0,
-            "erosion": 0.0,
-            "weirdness": 0.0,
-            "depth": 0.0,
-            "offset": 0.0
-          }
-        },
-        {
-          "biome": "minecraft:the_void",
-          "parameters": {
-            "temperature": -0.15,
-            "humidity": 0.9,
-            "continentalness": -1.2,
             "erosion": 0.0,
             "weirdness": 0.0,
             "depth": 0.0,
@@ -1367,6 +1355,18 @@
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.9,
+            "continentalness": -1.2,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "minecraft:the_void",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0.9,
             "continentalness": -0.7,
             "erosion": 0.0,
             "weirdness": 0.0,
@@ -1399,7 +1399,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.9,
@@ -1411,7 +1411,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.9,
@@ -1423,7 +1423,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.9,
@@ -1435,7 +1435,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": -0.15,
             "humidity": 0.9,
@@ -1495,7 +1495,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 0.2,
             "humidity": -1.0,
@@ -1507,7 +1507,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 0.2,
             "humidity": -1.0,
@@ -1519,7 +1519,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.2,
             "humidity": -1.0,
@@ -1531,7 +1531,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.2,
             "humidity": -1.0,
@@ -1591,7 +1591,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 0.2,
             "humidity": -0.35,
@@ -1603,7 +1603,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 0.2,
             "humidity": -0.35,
@@ -1615,7 +1615,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.2,
             "humidity": -0.35,
@@ -1627,7 +1627,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.2,
             "humidity": -0.35,
@@ -1687,7 +1687,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 0.2,
             "humidity": 0.1,
@@ -1699,7 +1699,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 0.2,
             "humidity": 0.1,
@@ -1711,7 +1711,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.2,
             "humidity": 0.1,
@@ -1723,7 +1723,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.2,
             "humidity": 0.1,
@@ -1783,7 +1783,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 0.2,
             "humidity": 0.45,
@@ -1795,7 +1795,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 0.2,
             "humidity": 0.45,
@@ -1807,7 +1807,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.2,
             "humidity": 0.45,
@@ -1819,7 +1819,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.2,
             "humidity": 0.45,
@@ -1879,7 +1879,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 0.2,
             "humidity": 0.9,
@@ -1891,7 +1891,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 0.2,
             "humidity": 0.9,
@@ -1903,7 +1903,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.2,
             "humidity": 0.9,
@@ -1915,7 +1915,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.2,
             "humidity": 0.9,
@@ -1975,7 +1975,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 0.55,
             "humidity": -1.0,
@@ -1987,7 +1987,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 0.55,
             "humidity": -1.0,
@@ -1999,7 +1999,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.55,
             "humidity": -1.0,
@@ -2011,7 +2011,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.55,
             "humidity": -1.0,
@@ -2071,7 +2071,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 0.55,
             "humidity": -0.35,
@@ -2083,7 +2083,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 0.55,
             "humidity": -0.35,
@@ -2095,7 +2095,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.55,
             "humidity": -0.35,
@@ -2107,7 +2107,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.55,
             "humidity": -0.35,
@@ -2167,7 +2167,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 0.55,
             "humidity": 0.1,
@@ -2179,7 +2179,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 0.55,
             "humidity": 0.1,
@@ -2191,7 +2191,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.55,
             "humidity": 0.1,
@@ -2203,7 +2203,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.55,
             "humidity": 0.1,
@@ -2263,7 +2263,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 0.55,
             "humidity": 0.45,
@@ -2275,7 +2275,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 0.55,
             "humidity": 0.45,
@@ -2287,7 +2287,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.55,
             "humidity": 0.45,
@@ -2299,7 +2299,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.55,
             "humidity": 0.45,
@@ -2359,7 +2359,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 0.55,
             "humidity": 0.9,
@@ -2371,7 +2371,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 0.55,
             "humidity": 0.9,
@@ -2383,7 +2383,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.55,
             "humidity": 0.9,
@@ -2395,7 +2395,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 0.55,
             "humidity": 0.9,
@@ -2455,7 +2455,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 1.0,
             "humidity": -1.0,
@@ -2467,7 +2467,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 1.0,
             "humidity": -1.0,
@@ -2479,7 +2479,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 1.0,
             "humidity": -1.0,
@@ -2491,7 +2491,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 1.0,
             "humidity": -1.0,
@@ -2551,7 +2551,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 1.0,
             "humidity": -0.35,
@@ -2563,7 +2563,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 1.0,
             "humidity": -0.35,
@@ -2575,7 +2575,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 1.0,
             "humidity": -0.35,
@@ -2587,7 +2587,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 1.0,
             "humidity": -0.35,
@@ -2647,7 +2647,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.1,
@@ -2659,7 +2659,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.1,
@@ -2671,7 +2671,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.1,
@@ -2683,7 +2683,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.1,
@@ -2743,7 +2743,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.45,
@@ -2755,7 +2755,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.45,
@@ -2767,7 +2767,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.45,
@@ -2779,7 +2779,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.45,
@@ -2839,7 +2839,7 @@
           }
         },
         {
-          "biome": "minecraft:cherry_grove",
+          "biome": "minecraft:mushroom_fields",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.9,
@@ -2851,7 +2851,7 @@
           }
         },
         {
-          "biome": "minecraft:flower_forest",
+          "biome": "minecraft:cherry_grove",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.9,
@@ -2863,7 +2863,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.9,
@@ -2875,7 +2875,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "minecraft:flower_forest",
           "parameters": {
             "temperature": 1.0,
             "humidity": 0.9,

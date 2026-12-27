@@ -7,7 +7,7 @@
       "type": "minecraft:multi_noise",
       "biomes": [
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -1.0,
             "humidity": -1.0,
@@ -19,7 +19,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -1.0,
             "humidity": -1.0,
@@ -31,7 +31,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -1.0,
             "humidity": -1.0,
@@ -103,7 +103,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -1.0,
             "humidity": -0.35,
@@ -115,7 +115,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -1.0,
             "humidity": -0.35,
@@ -127,7 +127,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -1.0,
             "humidity": -0.35,
@@ -487,7 +487,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -0.45,
             "humidity": -1.0,
@@ -499,7 +499,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -0.45,
             "humidity": -1.0,
@@ -511,7 +511,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -0.45,
             "humidity": -1.0,
@@ -583,7 +583,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -0.45,
             "humidity": -0.35,
@@ -595,7 +595,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -0.45,
             "humidity": -0.35,
@@ -607,7 +607,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -0.45,
             "humidity": -0.35,
@@ -967,7 +967,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -0.15,
             "humidity": -1.0,
@@ -979,7 +979,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -0.15,
             "humidity": -1.0,
@@ -991,7 +991,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -0.15,
             "humidity": -1.0,
@@ -1063,7 +1063,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -0.15,
             "humidity": -0.35,
@@ -1075,7 +1075,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -0.15,
             "humidity": -0.35,
@@ -1087,7 +1087,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": -0.15,
             "humidity": -0.35,
@@ -1447,7 +1447,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 0.2,
             "humidity": -1.0,
@@ -1459,7 +1459,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 0.2,
             "humidity": -1.0,
@@ -1471,7 +1471,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 0.2,
             "humidity": -1.0,
@@ -1543,7 +1543,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 0.2,
             "humidity": -0.35,
@@ -1555,7 +1555,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 0.2,
             "humidity": -0.35,
@@ -1567,7 +1567,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 0.2,
             "humidity": -0.35,
@@ -1927,7 +1927,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 0.55,
             "humidity": -1.0,
@@ -1939,7 +1939,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 0.55,
             "humidity": -1.0,
@@ -1951,7 +1951,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 0.55,
             "humidity": -1.0,
@@ -2023,7 +2023,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 0.55,
             "humidity": -0.35,
@@ -2035,7 +2035,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 0.55,
             "humidity": -0.35,
@@ -2047,7 +2047,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 0.55,
             "humidity": -0.35,
@@ -2407,7 +2407,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 1.0,
             "humidity": -1.0,
@@ -2419,7 +2419,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 1.0,
             "humidity": -1.0,
@@ -2431,7 +2431,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 1.0,
             "humidity": -1.0,
@@ -2503,7 +2503,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 1.0,
             "humidity": -0.35,
@@ -2515,7 +2515,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 1.0,
             "humidity": -0.35,
@@ -2527,7 +2527,7 @@
           }
         },
         {
-          "biome": "minecraft:deep_dark",
+          "biome": "minecraft:dripstone_caves",
           "parameters": {
             "temperature": 1.0,
             "humidity": -0.35,
