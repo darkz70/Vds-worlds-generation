@@ -1,9 +1,6 @@
 {
   "block.eightworlds.world_portal": "Портал мира",
   "item.eightworlds.key_home": "Ключ: обычный мир",
-  "item.eightworlds.key.need_wall": "Портал ставится на вертикальную стену",
-  "item.eightworlds.key.no_room": "Нет места: нужно 2x3 свободных блока",
-  "item.eightworlds.key.placed": "Портал в мир «%s» создан",
   "block.eightworlds.time_stone": "Камень времени",
   "block.eightworlds.time_soil": "Земля времени",
   "block.eightworlds.time_crystal": "Кристалл времени",

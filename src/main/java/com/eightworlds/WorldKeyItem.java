@@ -2,7 +2,6 @@ package com.eightworlds;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionResult;
@@ -43,10 +42,6 @@ public class WorldKeyItem extends Item {
 		}
 
 		if (face.getAxis().isVertical()) {
-			if (!level.isClientSide && player != null) {
-				player.displayClientMessage(Component.translatable("item.eightworlds.key.need_wall"), true);
-			}
-
 			return InteractionResult.FAIL;
 		}
 
@@ -72,19 +67,10 @@ public class WorldKeyItem extends Item {
 		}
 
 		if (placed == 0) {
-			if (player != null) {
-				player.displayClientMessage(Component.translatable("item.eightworlds.key.no_room"), true);
-			}
-
 			return InteractionResult.FAIL;
 		}
 
 		level.playSound(null, pos, SoundEvents.END_PORTAL_SPAWN, SoundSource.BLOCKS, 0.8F, 1.3F);
-
-		if (player != null) {
-			player.displayClientMessage(
-					Component.translatable("item.eightworlds.key.placed", Worlds.nameRu(this.world)), true);
-		}
 
 		return InteractionResult.SUCCESS;
 	}

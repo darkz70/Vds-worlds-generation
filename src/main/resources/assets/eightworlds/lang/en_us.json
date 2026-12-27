@@ -1,9 +1,6 @@
 {
   "block.eightworlds.world_portal": "World Portal",
   "item.eightworlds.key_home": "Key: Overworld",
-  "item.eightworlds.key.need_wall": "The portal needs a vertical wall",
-  "item.eightworlds.key.no_room": "No room: 2x3 free blocks needed",
-  "item.eightworlds.key.placed": "Portal to %s created",
   "block.eightworlds.time_stone": "Stone of Time",
   "block.eightworlds.time_soil": "Soil of Time",
   "block.eightworlds.time_crystal": "Crystal of Time",

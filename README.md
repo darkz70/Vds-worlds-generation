@@ -38,6 +38,9 @@
 3. ПКМ по порталу — телепорт. Shift+ПКМ ключом — телепорт без постройки портала.
 4. Команды: `/worlds list`, `/worlds tp <0-13>` (0 — обычный мир), `/worlds home`.
 
+Мод не пишет ничего в чат и не показывает надписей на экране — ни при загрузке, ни при
+телепорте, ни при работе с ключом.
+
 ## Структура проекта
 
 ```
@@ -58,7 +61,7 @@ src/main/resources/
   data/eightworlds/recipe/                   — ключи
   data/eightworlds/function/                 — init, home, tp/1..13
   data/minecraft/tags/block/                 — свои камни/почвы для руды и травы
-  assets/eightworlds/                        — blockstates, модели, текстуры, языки
+  assets/eightworlds/                        — blockstates, модели, текстуры 16×16, языки
 ```
 
 ## Как менять генерацию
