@@ -1,8 +1,6 @@
 {
   "values": [
-    "eightworlds:time_soil",
     "eightworlds:matter_soil",
-    "eightworlds:space_soil",
     "eightworlds:lush_soil",
     "eightworlds:death_soil",
     "eightworlds:dark_soil",
@@ -11,7 +9,6 @@
     "eightworlds:stone_soil",
     "eightworlds:ashen_soil",
     "eightworlds:oceans_soil",
-    "eightworlds:energy_soil",
     "eightworlds:illusion_soil"
   ]
 }
