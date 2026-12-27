@@ -1,0 +1,7 @@
+{
+  "parent": "eightworlds:block/aspect_path_base",
+  "textures": {
+    "top": "eightworlds:block/light_path",
+    "side": "eightworlds:block/light_soil"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "eightworlds:block/aspect_path_base",
+  "textures": {
+    "top": "eightworlds:block/matter_path",
+    "side": "eightworlds:block/matter_soil"
+  }
+}

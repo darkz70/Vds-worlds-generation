@@ -1,0 +1,8 @@
+{
+  "parent": "eightworlds:block/aspect_grass_base",
+  "textures": {
+    "top": "eightworlds:block/illusion_grass",
+    "side": "eightworlds:block/illusion_soil",
+    "bottom": "eightworlds:block/illusion_soil"
+  }
+}

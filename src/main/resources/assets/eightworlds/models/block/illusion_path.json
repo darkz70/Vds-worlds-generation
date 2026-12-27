@@ -1,0 +1,7 @@
+{
+  "parent": "eightworlds:block/aspect_path_base",
+  "textures": {
+    "top": "eightworlds:block/illusion_path",
+    "side": "eightworlds:block/illusion_soil"
+  }
+}

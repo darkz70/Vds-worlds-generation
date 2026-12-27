@@ -1,0 +1,7 @@
+{
+  "parent": "eightworlds:block/aspect_path_base",
+  "textures": {
+    "top": "eightworlds:block/lush_path",
+    "side": "eightworlds:block/lush_soil"
+  }
+}

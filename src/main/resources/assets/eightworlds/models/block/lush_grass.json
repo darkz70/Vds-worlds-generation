@@ -1,0 +1,8 @@
+{
+  "parent": "eightworlds:block/aspect_grass_base",
+  "textures": {
+    "top": "eightworlds:block/lush_grass",
+    "side": "eightworlds:block/lush_soil",
+    "bottom": "eightworlds:block/lush_soil"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "eightworlds:block/aspect_path_base",
+  "textures": {
+    "top": "eightworlds:block/skyislands_path",
+    "side": "eightworlds:block/skyislands_soil"
+  }
+}
