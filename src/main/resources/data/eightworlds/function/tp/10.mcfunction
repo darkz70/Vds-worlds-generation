@@ -1,7 +1,7 @@
-# 8 Worlds · 10: Бескрайний Океан (вода)
-execute in eightworlds:oceans run tp @s 0 200 0
-execute in eightworlds:oceans run spreadplayers 0 0 8 250 under 250 true @s
-execute in eightworlds:oceans run effect give @s minecraft:slow_falling 20 0 true
-execute in eightworlds:oceans run tellraw @s [{"text": "10. Бескрайний Океан", "color": "blue", "bold": true}, {"text": " · вода · холодный океан, айсберги и редкие каменные острова", "color": "gray"}]
-execute in eightworlds:oceans run title @s subtitle {"text": "вода", "color": "gray"}
-execute in eightworlds:oceans run title @s title {"text": "Бескрайний Океан", "color": "blue", "bold": true}
+# 8 Worlds · 10: Пепельные Пустоши (огонь)
+execute in eightworlds:ashen run tp @s 0 200 0
+execute in eightworlds:ashen run spreadplayers 0 0 8 250 under 250 true @s
+execute in eightworlds:ashen run effect give @s minecraft:slow_falling 20 0 true
+execute in eightworlds:ashen run tellraw @s [{"text": "10. Пепельные Пустоши", "color": "gold", "bold": true}, {"text": " · огонь · свои биомы и блоки", "color": "gray"}]
+execute in eightworlds:ashen run title @s subtitle {"text": "огонь", "color": "gray"}
+execute in eightworlds:ashen run title @s title {"text": "Пепельные Пустоши", "color": "gold", "bold": true}

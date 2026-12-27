@@ -2,19 +2,13 @@
   "type": "eightworlds:space",
   "generator": {
     "type": "minecraft:noise",
-    "settings": "minecraft:overworld",
+    "settings": "eightworlds:space",
     "biome_source": {
       "type": "minecraft:checkerboard",
       "scale": 6,
       "biomes": [
-        "minecraft:cherry_grove",
-        "minecraft:meadow",
-        "minecraft:snowy_plains",
-        "minecraft:mushroom_fields",
-        "minecraft:bamboo_jungle",
-        "minecraft:ice_spikes",
-        "minecraft:stony_peaks",
-        "minecraft:sunflower_plains"
+        "eightworlds:space_core",
+        "eightworlds:space_wild"
       ]
     }
   }

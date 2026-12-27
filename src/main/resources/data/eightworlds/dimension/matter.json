@@ -9,45 +9,17 @@
           "height": 1
         },
         {
-          "block": "minecraft:stone",
-          "height": 37
+          "block": "eightworlds:matter_stone",
+          "height": 56
         },
         {
-          "block": "minecraft:copper_ore",
-          "height": 4
-        },
-        {
-          "block": "minecraft:granite",
-          "height": 4
-        },
-        {
-          "block": "minecraft:iron_ore",
-          "height": 4
-        },
-        {
-          "block": "minecraft:orange_terracotta",
-          "height": 4
-        },
-        {
-          "block": "minecraft:white_terracotta",
-          "height": 3
-        },
-        {
-          "block": "minecraft:gold_ore",
-          "height": 2
-        },
-        {
-          "block": "minecraft:red_terracotta",
-          "height": 3
-        },
-        {
-          "block": "minecraft:terracotta",
-          "height": 2
+          "block": "eightworlds:matter_soil",
+          "height": 7
         }
       ],
-      "biome": "minecraft:badlands",
+      "biome": "eightworlds:matter_core",
       "lakes": false,
-      "features": true,
+      "features": false,
       "structure_overrides": []
     }
   }

@@ -100,6 +100,6 @@ jobs:
           else
             gh release create "$TAG" "$JAR" \
               --target "$GITHUB_SHA" \
-              --title "8 Worlds — 13 аспектов (Minecraft 1.21.1, Fabric)" \
-              --notes "13 миров-аспектов с разной генерацией, порталы, ключи и команда /worlds. Нужны Fabric Loader и Fabric API для 1.21.1."
+              --title "8 Worlds — миры-аспекты (Minecraft 1.21.1, Fabric)" \
+              --notes "Миры-аспекты с разной генерацией, порталы, ключи и команда /worlds. Нужны Fabric Loader и Fabric API для 1.21.1. Подробности — в CHANGELOG.md."
           fi
