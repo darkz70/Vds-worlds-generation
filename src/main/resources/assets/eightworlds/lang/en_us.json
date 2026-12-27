@@ -22,12 +22,8 @@
   "block.eightworlds.world_portal.skyislands": "Sky Islands",
   "item.eightworlds.key_stone": "Key: Stone Barrens",
   "block.eightworlds.world_portal.stone": "Stone Barrens",
-  "item.eightworlds.key_ashen": "Key: Ashen Wastes",
-  "block.eightworlds.world_portal.ashen": "Ashen Wastes",
   "item.eightworlds.key_oceans": "Key: Endless Ocean",
   "block.eightworlds.world_portal.oceans": "Endless Ocean",
   "item.eightworlds.key_energy": "Key: Storm Canyons",
-  "block.eightworlds.world_portal.energy": "Storm Canyons",
-  "item.eightworlds.key_illusion": "Key: Illusion",
-  "block.eightworlds.world_portal.illusion": "Illusion"
+  "block.eightworlds.world_portal.energy": "Storm Canyons"
 }

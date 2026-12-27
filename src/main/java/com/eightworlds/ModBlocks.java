@@ -8,8 +8,8 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 
 public final class ModBlocks {
-	/** 0 — обычный мир, 1..13 — 13 аспектов. */
-	public static final IntegerProperty WORLD = IntegerProperty.create("world", 0, 13);
+	/** 0 — обычный мир, 1..11 — миры-аспекты. */
+	public static final IntegerProperty WORLD = IntegerProperty.create("world", 0, 11);
 
 	public static final Block WORLD_PORTAL = new Block(BlockBehaviour.Properties.of()
 			.noCollission()

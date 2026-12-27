@@ -31,16 +31,10 @@
       "model": "eightworlds:block/portal_stone"
     },
     "world=10": {
-      "model": "eightworlds:block/portal_ashen"
-    },
-    "world=11": {
       "model": "eightworlds:block/portal_oceans"
     },
-    "world=12": {
+    "world=11": {
       "model": "eightworlds:block/portal_energy"
-    },
-    "world=13": {
-      "model": "eightworlds:block/portal_illusion"
     }
   }
 }

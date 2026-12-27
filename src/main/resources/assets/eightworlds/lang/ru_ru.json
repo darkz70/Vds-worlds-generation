@@ -22,12 +22,8 @@
   "block.eightworlds.world_portal.skyislands": "Небесные Острова",
   "item.eightworlds.key_stone": "Ключ: Каменные Пустоши",
   "block.eightworlds.world_portal.stone": "Каменные Пустоши",
-  "item.eightworlds.key_ashen": "Ключ: Пепельные Пустоши",
-  "block.eightworlds.world_portal.ashen": "Пепельные Пустоши",
   "item.eightworlds.key_oceans": "Ключ: Бескрайний Океан",
   "block.eightworlds.world_portal.oceans": "Бескрайний Океан",
   "item.eightworlds.key_energy": "Ключ: Грозовые Каньоны",
-  "block.eightworlds.world_portal.energy": "Грозовые Каньоны",
-  "item.eightworlds.key_illusion": "Ключ: Иллюзия",
-  "block.eightworlds.world_portal.illusion": "Иллюзия"
+  "block.eightworlds.world_portal.energy": "Грозовые Каньоны"
 }

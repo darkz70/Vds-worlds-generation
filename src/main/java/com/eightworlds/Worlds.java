@@ -1,34 +1,32 @@
 package com.eightworlds;
 
 /**
- * 13 аспектов сериала: порядок здесь = номеру функции {@code eightworlds:tp/N}.
+ * Миры-аспекты: порядок здесь = номеру функции {@code eightworlds:tp/N}.
  * <p>
- * 0 — обычный мир, 1..13 — миры (см. {@code ModBlocks.WORLD}).
+ * 0 — обычный мир, 1..11 — миры (см. {@code ModBlocks.WORLD}).
  */
 public final class Worlds {
 	public static final String[] IDS = {
-			"time", "matter", "space", "lush", "death", "dark", "light",
-			"skyislands", "stone", "ashen", "oceans", "energy", "illusion"
+			"time", "matter", "space", "lush", "death", "dark",
+			"light", "skyislands", "stone", "oceans", "energy"
 	};
 
 	public static final String[] RU = {
 			"Пески Времени", "Пласты Материи", "Разломы Пространства", "Пышный Лес",
 			"Мёртвые Топи", "Чёрные Глубины", "Светлые Поля", "Небесные Острова",
-			"Каменные Пустоши", "Пепельные Пустоши", "Бескрайний Океан",
-			"Грозовые Каньоны", "Иллюзия"
+			"Каменные Пустоши", "Бескрайний Океан", "Грозовые Каньоны"
 	};
 
 	public static final String[] EN = {
 			"Sands of Time", "Strata of Matter", "Rifts of Space", "Lush Forest",
 			"Dead Marshes", "Black Depths", "Bright Fields", "Sky Islands",
-			"Stone Barrens", "Ashen Wastes", "Endless Ocean",
-			"Storm Canyons", "Illusion"
+			"Stone Barrens", "Endless Ocean", "Storm Canyons"
 	};
 
 	/** Аспекты (для /worlds list). */
 	public static final String[] ASPECT = {
-			"время", "материя", "пространство", "жизнь", "смерть", "тьма", "свет",
-			"воздух", "камень", "огонь", "вода", "энергия", "иллюзия"
+			"время", "материя", "пространство", "жизнь", "смерть", "тьма",
+			"свет", "воздух", "камень", "вода", "энергия"
 	};
 
 	public static int count() {
