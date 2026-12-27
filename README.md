@@ -92,4 +92,6 @@ src/main/resources/
 
 ## Лицензия
 
-MIT.
+Код — MIT. Текстуры блоков сделаны на основе **Kenney Voxel Pack** (CC0,
+[kenney.nl](https://kenney.nl/assets/voxel-pack), Minetest-порт TumeniNodes) — перекрашены
+под аспекты; исходный набор распространяется по CC0.
