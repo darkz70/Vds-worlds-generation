@@ -9,6 +9,19 @@
     "eightworlds:stone_soil",
     "eightworlds:ashen_soil",
     "eightworlds:oceans_soil",
-    "eightworlds:illusion_soil"
+    "eightworlds:illusion_soil",
+    "eightworlds:time_grass",
+    "eightworlds:matter_grass",
+    "eightworlds:space_grass",
+    "eightworlds:lush_grass",
+    "eightworlds:death_grass",
+    "eightworlds:dark_grass",
+    "eightworlds:light_grass",
+    "eightworlds:skyislands_grass",
+    "eightworlds:stone_grass",
+    "eightworlds:ashen_grass",
+    "eightworlds:oceans_grass",
+    "eightworlds:energy_grass",
+    "eightworlds:illusion_grass"
   ]
 }
