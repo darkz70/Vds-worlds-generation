@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "eightworlds:ashen_oak_log",
+    "eightworlds:ashen_oak_wood",
+    "eightworlds:ashen_stripped_oak_log",
+    "eightworlds:ashen_stripped_oak_wood"
+  ]
+}

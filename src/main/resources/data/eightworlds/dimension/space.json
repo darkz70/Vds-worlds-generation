@@ -8,7 +8,8 @@
       "scale": 6,
       "biomes": [
         "eightworlds:space_core",
-        "eightworlds:space_wild"
+        "eightworlds:space_wild",
+        "eightworlds:space_grove"
       ]
     }
   }

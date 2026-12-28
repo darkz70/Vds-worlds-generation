@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "eightworlds:block/skyislands_oak_leaves"
+  }
+}

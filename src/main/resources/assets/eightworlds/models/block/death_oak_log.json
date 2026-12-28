@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "eightworlds:block/death_oak_log_top",
+    "side": "eightworlds:block/death_oak_log"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "eightworlds:block/skyislands_oak_sapling"
+  }
+}

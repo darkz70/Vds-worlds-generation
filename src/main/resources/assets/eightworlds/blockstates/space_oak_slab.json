@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "eightworlds:block/space_oak_slab"
+    },
+    "type=double": {
+      "model": "eightworlds:block/space_oak_planks"
+    },
+    "type=top": {
+      "model": "eightworlds:block/space_oak_slab_top"
+    }
+  }
+}

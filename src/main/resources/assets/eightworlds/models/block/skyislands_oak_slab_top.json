@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "eightworlds:block/skyislands_oak_planks",
+    "side": "eightworlds:block/skyislands_oak_planks",
+    "top": "eightworlds:block/skyislands_oak_planks"
+  }
+}

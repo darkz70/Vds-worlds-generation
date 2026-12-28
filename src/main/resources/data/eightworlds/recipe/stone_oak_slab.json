@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "eightworlds:stone_oak_planks"
+    }
+  },
+  "result": {
+    "id": "eightworlds:stone_oak_slab",
+    "count": 6
+  }
+}

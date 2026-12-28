@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "textures": {
+    "texture": "eightworlds:block/skyislands_oak_planks"
+  }
+}

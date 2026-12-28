@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "eightworlds:time_oak_slab",
+    "eightworlds:matter_oak_slab",
+    "eightworlds:space_oak_slab",
+    "eightworlds:lush_oak_slab",
+    "eightworlds:death_oak_slab",
+    "eightworlds:dark_oak_slab",
+    "eightworlds:light_oak_slab",
+    "eightworlds:skyislands_oak_slab",
+    "eightworlds:stone_oak_slab",
+    "eightworlds:ashen_oak_slab",
+    "eightworlds:oceans_oak_slab",
+    "eightworlds:energy_oak_slab",
+    "eightworlds:illusion_oak_slab"
+  ]
+}

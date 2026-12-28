@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "eightworlds:block/lush_oak_sapling"
+  }
+}

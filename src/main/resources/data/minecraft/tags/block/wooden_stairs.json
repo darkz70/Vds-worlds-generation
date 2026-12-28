@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "eightworlds:time_oak_stairs",
+    "eightworlds:matter_oak_stairs",
+    "eightworlds:space_oak_stairs",
+    "eightworlds:lush_oak_stairs",
+    "eightworlds:death_oak_stairs",
+    "eightworlds:dark_oak_stairs",
+    "eightworlds:light_oak_stairs",
+    "eightworlds:skyislands_oak_stairs",
+    "eightworlds:stone_oak_stairs",
+    "eightworlds:ashen_oak_stairs",
+    "eightworlds:oceans_oak_stairs",
+    "eightworlds:energy_oak_stairs",
+    "eightworlds:illusion_oak_stairs"
+  ]
+}

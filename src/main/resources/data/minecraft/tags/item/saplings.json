@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "eightworlds:time_oak_sapling",
+    "eightworlds:matter_oak_sapling",
+    "eightworlds:space_oak_sapling",
+    "eightworlds:lush_oak_sapling",
+    "eightworlds:death_oak_sapling",
+    "eightworlds:dark_oak_sapling",
+    "eightworlds:light_oak_sapling",
+    "eightworlds:skyislands_oak_sapling",
+    "eightworlds:stone_oak_sapling",
+    "eightworlds:ashen_oak_sapling",
+    "eightworlds:oceans_oak_sapling",
+    "eightworlds:energy_oak_sapling",
+    "eightworlds:illusion_oak_sapling"
+  ]
+}

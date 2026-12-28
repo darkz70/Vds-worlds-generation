@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "eightworlds:block/skyislands_oak_log",
+    "side": "eightworlds:block/skyislands_oak_log"
+  }
+}

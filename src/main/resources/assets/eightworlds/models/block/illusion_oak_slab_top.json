@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "eightworlds:block/illusion_oak_planks",
+    "side": "eightworlds:block/illusion_oak_planks",
+    "top": "eightworlds:block/illusion_oak_planks"
+  }
+}

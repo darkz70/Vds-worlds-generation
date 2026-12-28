@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "tag": "eightworlds:death_oak_logs"
+    }
+  ],
+  "result": {
+    "id": "eightworlds:death_oak_planks",
+    "count": 4
+  }
+}

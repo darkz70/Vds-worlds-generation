@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "eightworlds:block/matter_oak_leaves"
+  }
+}

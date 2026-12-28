@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "eightworlds:block/time_oak_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "eightworlds:block/time_oak_wood"
+    },
+    "axis=z": {
+      "model": "eightworlds:block/time_oak_wood",
+      "x": 90
+    }
+  }
+}

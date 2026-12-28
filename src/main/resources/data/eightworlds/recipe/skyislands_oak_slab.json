@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "eightworlds:skyislands_oak_planks"
+    }
+  },
+  "result": {
+    "id": "eightworlds:skyislands_oak_slab",
+    "count": 6
+  }
+}

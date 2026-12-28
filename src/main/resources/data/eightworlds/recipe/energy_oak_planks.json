@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "tag": "eightworlds:energy_oak_logs"
+    }
+  ],
+  "result": {
+    "id": "eightworlds:energy_oak_planks",
+    "count": 4
+  }
+}

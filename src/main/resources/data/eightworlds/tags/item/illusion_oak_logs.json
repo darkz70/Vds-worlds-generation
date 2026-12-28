@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "eightworlds:illusion_oak_log",
+    "eightworlds:illusion_oak_wood",
+    "eightworlds:illusion_stripped_oak_log",
+    "eightworlds:illusion_stripped_oak_wood"
+  ]
+}

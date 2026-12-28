@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "eightworlds:time_oak_fence_gate",
+    "eightworlds:matter_oak_fence_gate",
+    "eightworlds:space_oak_fence_gate",
+    "eightworlds:lush_oak_fence_gate",
+    "eightworlds:death_oak_fence_gate",
+    "eightworlds:dark_oak_fence_gate",
+    "eightworlds:light_oak_fence_gate",
+    "eightworlds:skyislands_oak_fence_gate",
+    "eightworlds:stone_oak_fence_gate",
+    "eightworlds:ashen_oak_fence_gate",
+    "eightworlds:oceans_oak_fence_gate",
+    "eightworlds:energy_oak_fence_gate",
+    "eightworlds:illusion_oak_fence_gate"
+  ]
+}

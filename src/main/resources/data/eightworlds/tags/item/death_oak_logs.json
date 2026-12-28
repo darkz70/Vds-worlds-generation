@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "eightworlds:death_oak_log",
+    "eightworlds:death_oak_wood",
+    "eightworlds:death_stripped_oak_log",
+    "eightworlds:death_stripped_oak_wood"
+  ]
+}

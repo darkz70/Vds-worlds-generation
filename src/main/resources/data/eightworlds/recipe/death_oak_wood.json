@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "eightworlds:death_oak_log"
+    }
+  },
+  "result": {
+    "id": "eightworlds:death_oak_wood",
+    "count": 3
+  }
+}

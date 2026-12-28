@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "eightworlds:time_oak_leaves",
+    "eightworlds:matter_oak_leaves",
+    "eightworlds:space_oak_leaves",
+    "eightworlds:lush_oak_leaves",
+    "eightworlds:death_oak_leaves",
+    "eightworlds:dark_oak_leaves",
+    "eightworlds:light_oak_leaves",
+    "eightworlds:skyislands_oak_leaves",
+    "eightworlds:stone_oak_leaves",
+    "eightworlds:ashen_oak_leaves",
+    "eightworlds:oceans_oak_leaves",
+    "eightworlds:energy_oak_leaves",
+    "eightworlds:illusion_oak_leaves"
+  ]
+}

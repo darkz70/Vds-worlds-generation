@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_side",
+  "textures": {
+    "texture": "eightworlds:block/stone_oak_planks"
+  }
+}

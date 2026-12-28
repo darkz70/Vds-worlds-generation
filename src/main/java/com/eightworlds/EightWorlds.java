@@ -22,6 +22,7 @@ public class EightWorlds implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModBlocks.init();
+		GroveBlocks.init();
 		ModItems.init();
 		WorldTravel.init();
 		ModCommands.init();

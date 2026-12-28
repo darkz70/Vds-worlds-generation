@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "eightworlds:time_oak_planks",
+    "eightworlds:matter_oak_planks",
+    "eightworlds:space_oak_planks",
+    "eightworlds:lush_oak_planks",
+    "eightworlds:death_oak_planks",
+    "eightworlds:dark_oak_planks",
+    "eightworlds:light_oak_planks",
+    "eightworlds:skyislands_oak_planks",
+    "eightworlds:stone_oak_planks",
+    "eightworlds:ashen_oak_planks",
+    "eightworlds:oceans_oak_planks",
+    "eightworlds:energy_oak_planks",
+    "eightworlds:illusion_oak_planks"
+  ]
+}
