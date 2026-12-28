@@ -22,6 +22,7 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
+import net.minecraft.world.level.block.state.properties.WoodType;
 
 public final class GroveTransport {
     public static final List<EntityType<Boat>> BOAT_TYPES = new ArrayList<>();
@@ -40,7 +41,7 @@ public final class GroveTransport {
     public static void init() {
         for (String world : Worlds.IDS) {
             String wood = world + "_oak";
-            var type = WoodTypeBuilder.register(EightWorlds.id(wood), BlockSetType.OAK);
+            var type = WoodTypeBuilder.copyOf(WoodType.OAK).register(EightWorlds.id(wood), BlockSetType.OAK);
             var properties = BlockBehaviour.Properties.of().strength(1.0F).sound(SoundType.WOOD)
                     .noCollission().noOcclusion();
             Block standing = registerBlock(wood + "_sign", new StandingSignBlock(type, properties));
