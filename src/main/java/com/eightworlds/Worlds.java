@@ -12,16 +12,16 @@ public final class Worlds {
 	};
 
 	public static final String[] RU = {
-			"Пески Времени", "Пласты Материи", "Разломы Пространства", "Лес жизни",
-			"Мёртвые Топи", "Чёрные Глубины", "Светлые Поля", "Небесные Острова",
-			"Каменные Пустоши", "Пепельные Пустоши", "Бескрайний Океан",
-			"Грозовые Каньоны", "Иллюзия"
+			"Часы вечности", "Сердце материи", "Швы пространства", "Лес жизни",
+			"Долина забвения", "Бездна теней", "Предел рассвета", "Архипелаг ветров",
+			"Каменный предел", "Пылающие недра", "Океан глубин",
+			"Грозовой разлом", "Зеркальные миры"
 	};
 
 	public static final String[] EN = {
-			"Sands of Time", "Strata of Matter", "Rifts of Space", "Forest of Life",
-			"Dead Marshes", "Black Depths", "Bright Fields", "Sky Islands",
-			"Stone Barrens", "Ashen Wastes", "Endless Ocean", "Storm Canyons", "Illusion"
+			"Eternity's Clock", "Heart of Matter", "Seams of Space", "Forest of Life",
+			"Valley of Oblivion", "Abyss of Shadows", "Dawn's Edge", "Wind Archipelago",
+			"Stone Frontier", "Blazing Depths", "Ocean of Depths", "Storm Rift", "Mirror Realms"
 	};
 
 	/** Аспекты (для /worlds list). */

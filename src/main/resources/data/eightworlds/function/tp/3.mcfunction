@@ -1,4 +1,4 @@
-# 8 Worlds · 3: Разломы Пространства (пространство)
+# 8 Worlds · 3: Швы пространства
 execute in eightworlds:space run tp @s 0 200 0
 execute in eightworlds:space run spreadplayers 0 0 8 250 under 250 true @s
 execute in eightworlds:space run effect give @s minecraft:slow_falling 20 0 true
