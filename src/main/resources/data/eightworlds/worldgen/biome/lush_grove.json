@@ -6,7 +6,9 @@
     "sky_color": 4820537,
     "fog_color": 9887864,
     "water_color": 5679172,
-    "water_fog_color": 2509346
+    "water_fog_color": 2509346,
+    "foliage_color": 7387211,
+    "grass_color": 8503120
   },
   "carvers": {
     "air": [
@@ -43,10 +45,10 @@
       "minecraft:spring_water"
     ],
     [
-      "minecraft:bamboo",
-      "minecraft:patch_waterlily",
-      "eightworlds:lush_grove_tree",
-      "eightworlds:lush_grove_plants"
+      "eightworlds:life_grove_trees",
+      "eightworlds:life_grove_plant",
+      "eightworlds:life_sunbell",
+      "eightworlds:life_moonbloom"
     ],
     []
   ],

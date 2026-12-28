@@ -12,14 +12,14 @@ public final class Worlds {
 	};
 
 	public static final String[] RU = {
-			"Пески Времени", "Пласты Материи", "Разломы Пространства", "Пышный Лес",
+			"Пески Времени", "Пласты Материи", "Разломы Пространства", "Лес жизни",
 			"Мёртвые Топи", "Чёрные Глубины", "Светлые Поля", "Небесные Острова",
 			"Каменные Пустоши", "Пепельные Пустоши", "Бескрайний Океан",
 			"Грозовые Каньоны", "Иллюзия"
 	};
 
 	public static final String[] EN = {
-			"Sands of Time", "Strata of Matter", "Rifts of Space", "Lush Forest",
+			"Sands of Time", "Strata of Matter", "Rifts of Space", "Forest of Life",
 			"Dead Marshes", "Black Depths", "Bright Fields", "Sky Islands",
 			"Stone Barrens", "Ashen Wastes", "Endless Ocean", "Storm Canyons", "Illusion"
 	};

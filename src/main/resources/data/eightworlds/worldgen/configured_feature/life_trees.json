@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.18,
+        "feature": {
+          "feature": "eightworlds:life_giant_tree",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.42,
+        "feature": {
+          "feature": "eightworlds:life_branching_tree",
+          "placement": []
+        }
+      }
+    ],
+    "default": {
+      "feature": "eightworlds:life_canopy_tree",
+      "placement": []
+    }
+  }
+}

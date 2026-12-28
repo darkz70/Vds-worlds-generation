@@ -16,7 +16,7 @@
   "block.eightworlds.lush_stone": "Stone of Life",
   "block.eightworlds.lush_soil": "Soil of Life",
   "block.eightworlds.lush_crystal": "Crystal of Life",
-  "item.eightworlds.key_lush": "Key: Пышный Лес",
+  "item.eightworlds.key_lush": "Key: Лес жизни",
   "block.eightworlds.death_stone": "Stone of Death",
   "block.eightworlds.death_soil": "Soil of Death",
   "block.eightworlds.death_crystal": "Crystal of Death",
@@ -177,7 +177,7 @@
   "block.eightworlds.lush_oak_fence_gate": "Life Oak Fence Gate",
   "block.eightworlds.lush_grove_plant": "Life Plant",
   "block.eightworlds.lush_oak_sapling": "Life Oak Sapling",
-  "biome.eightworlds.lush_grove": "Life Grove",
+  "biome.eightworlds.lush_grove": "Grove of Life",
   "block.eightworlds.death_grove_soil": "Death Soil",
   "block.eightworlds.death_grove_grass": "Death Grass",
   "block.eightworlds.death_oak_log": "Death Oak Log",
@@ -364,5 +364,9 @@
   "block.eightworlds.illusion_oak_sign": "Illusion Oak Sign",
   "block.eightworlds.illusion_oak_wall_sign": "Illusion Oak Sign",
   "block.eightworlds.illusion_oak_boat": "Illusion Oak Boat",
-  "item.eightworlds.illusion_oak_boat": "Illusion Oak Boat"
+  "item.eightworlds.illusion_oak_boat": "Illusion Oak Boat",
+  "block.eightworlds.life_sunbell": "Sunbell",
+  "block.eightworlds.life_moonbloom": "Moonbloom",
+  "biome.eightworlds.lush_core": "Forest of Life",
+  "biome.eightworlds.lush_wild": "Forest of Life"
 }

@@ -16,7 +16,7 @@
   "block.eightworlds.lush_stone": "Камень жизни",
   "block.eightworlds.lush_soil": "Земля жизни",
   "block.eightworlds.lush_crystal": "Кристалл жизни",
-  "item.eightworlds.key_lush": "Ключ: Пышный Лес",
+  "item.eightworlds.key_lush": "Ключ: Лес жизни",
   "block.eightworlds.death_stone": "Камень смерти",
   "block.eightworlds.death_soil": "Земля смерти",
   "block.eightworlds.death_crystal": "Кристалл смерти",
@@ -364,5 +364,9 @@
   "block.eightworlds.illusion_oak_sign": "Дубовая табличка иллюзии",
   "block.eightworlds.illusion_oak_wall_sign": "Дубовая табличка иллюзии",
   "block.eightworlds.illusion_oak_boat": "Дубовая лодка иллюзии",
-  "item.eightworlds.illusion_oak_boat": "Дубовая лодка иллюзии"
+  "item.eightworlds.illusion_oak_boat": "Дубовая лодка иллюзии",
+  "block.eightworlds.life_sunbell": "Солнечный колокольчик",
+  "block.eightworlds.life_moonbloom": "Лунный цветок",
+  "biome.eightworlds.lush_core": "Лес жизни",
+  "biome.eightworlds.lush_wild": "Лес жизни"
 }
