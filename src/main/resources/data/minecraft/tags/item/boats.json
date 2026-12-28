@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "eightworlds:time_oak_boat",
+    "eightworlds:matter_oak_boat",
+    "eightworlds:space_oak_boat",
+    "eightworlds:lush_oak_boat",
+    "eightworlds:death_oak_boat",
+    "eightworlds:dark_oak_boat",
+    "eightworlds:light_oak_boat",
+    "eightworlds:skyislands_oak_boat",
+    "eightworlds:stone_oak_boat",
+    "eightworlds:ashen_oak_boat",
+    "eightworlds:oceans_oak_boat",
+    "eightworlds:energy_oak_boat",
+    "eightworlds:illusion_oak_boat"
+  ]
+}

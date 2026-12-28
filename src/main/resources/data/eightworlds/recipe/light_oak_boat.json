@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X X",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "eightworlds:light_oak_planks"
+    }
+  },
+  "result": {
+    "id": "eightworlds:light_oak_boat",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "eightworlds:time_oak_sign",
+    "eightworlds:matter_oak_sign",
+    "eightworlds:space_oak_sign",
+    "eightworlds:lush_oak_sign",
+    "eightworlds:death_oak_sign",
+    "eightworlds:dark_oak_sign",
+    "eightworlds:light_oak_sign",
+    "eightworlds:skyislands_oak_sign",
+    "eightworlds:stone_oak_sign",
+    "eightworlds:ashen_oak_sign",
+    "eightworlds:oceans_oak_sign",
+    "eightworlds:energy_oak_sign",
+    "eightworlds:illusion_oak_sign"
+  ]
+}

@@ -1,1 +1,60 @@
-{"temperature":0.8,"downfall":0,"has_precipitation":false,"effects":{"sky_color":6052970,"fog_color":9868972,"water_color":6052970,"water_fog_color":1973798},"carvers":{"air":["minecraft:cave","minecraft:canyon"]},"features":[[],["minecraft:lake_lava_underground","minecraft:lake_lava_surface"],["minecraft:amethyst_geode"],[],[],[],["minecraft:ore_coal_upper","minecraft:ore_iron_upper","minecraft:ore_copper","minecraft:ore_gold","minecraft:ore_redstone","minecraft:ore_lapis","minecraft:ore_diamond"],[],["minecraft:spring_water"],["minecraft:glow_lichen","minecraft:brown_mushroom_taiga"],[]],"spawn_costs":{},"spawners":{"monster":[],"creature":[],"ambient":[],"axolotls":[],"misc":[],"underground_water_creature":[],"water_creature":[],"water_ambient":[]}}
+{
+  "temperature": 0.8,
+  "downfall": 0,
+  "has_precipitation": false,
+  "effects": {
+    "sky_color": 6052970,
+    "fog_color": 9868972,
+    "water_color": 6052970,
+    "water_fog_color": 1973798
+  },
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [
+      "minecraft:lake_lava_underground",
+      "minecraft:lake_lava_surface"
+    ],
+    [
+      "minecraft:amethyst_geode"
+    ],
+    [],
+    [],
+    [],
+    [
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_copper",
+      "minecraft:ore_gold",
+      "minecraft:ore_redstone",
+      "minecraft:ore_lapis",
+      "minecraft:ore_diamond"
+    ],
+    [],
+    [
+      "minecraft:spring_water"
+    ],
+    [
+      "minecraft:glow_lichen",
+      "minecraft:brown_mushroom_taiga",
+      "eightworlds:dark_wild_trees"
+    ],
+    []
+  ],
+  "spawn_costs": {},
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "misc": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": []
+  }
+}

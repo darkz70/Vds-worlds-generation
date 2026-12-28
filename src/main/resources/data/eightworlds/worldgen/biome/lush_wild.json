@@ -43,12 +43,12 @@
       "minecraft:spring_water"
     ],
     [
-      "minecraft:trees_jungle",
       "minecraft:patch_grass_jungle",
       "minecraft:bamboo",
       "minecraft:flower_flower_forest",
       "minecraft:patch_waterlily",
-      "minecraft:seagrass_warm"
+      "minecraft:seagrass_warm",
+      "eightworlds:lush_wild_trees"
     ],
     []
   ],

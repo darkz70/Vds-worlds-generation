@@ -45,8 +45,8 @@
     [
       "minecraft:patch_grass_normal",
       "minecraft:flower_default",
-      "minecraft:trees_cherry",
-      "minecraft:seagrass_normal"
+      "minecraft:seagrass_normal",
+      "eightworlds:space_wild_trees"
     ],
     []
   ],

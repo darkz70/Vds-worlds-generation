@@ -1,6 +1,6 @@
 {
   "temperature": 0.5,
-  "downfall": 0.0,
+  "downfall": 0,
   "has_precipitation": false,
   "effects": {
     "sky_color": 12362035,
@@ -44,7 +44,8 @@
     ],
     [
       "minecraft:patch_dead_bush_2",
-      "minecraft:patch_cactus_desert"
+      "minecraft:patch_cactus_desert",
+      "eightworlds:time_wild_trees"
     ],
     []
   ],

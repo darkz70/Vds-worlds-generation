@@ -45,7 +45,7 @@
     [
       "minecraft:patch_tall_grass_2",
       "minecraft:flower_meadow",
-      "minecraft:trees_birch"
+      "eightworlds:light_wild_trees"
     ],
     []
   ],

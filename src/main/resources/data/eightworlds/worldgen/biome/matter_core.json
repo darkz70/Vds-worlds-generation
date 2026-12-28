@@ -1,6 +1,6 @@
 {
   "temperature": 0.8,
-  "downfall": 0.0,
+  "downfall": 0,
   "has_precipitation": false,
   "effects": {
     "sky_color": 12088115,
@@ -42,7 +42,9 @@
     [
       "minecraft:spring_water"
     ],
-    [],
+    [
+      "eightworlds:matter_wild_trees"
+    ],
     []
   ],
   "spawn_costs": {},
